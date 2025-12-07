@@ -165,7 +165,7 @@ function App() {
           로켓배송
         </div>
         <div className="quick-link">
-          <img src="/green_rocket.jpg" alt="로켓프레시" className="quick-link-icon" />
+          <img src="/green_rocket.png" alt="로켓프레시" className="quick-link-icon" />
           로켓프레시
         </div>
         <div className="quick-link">
